@@ -2,7 +2,7 @@
   "name": "torchprofile",
   "package": "torchprofile",
   "version": "1.0.0",
-  "title": "مكتبة torchprofile — مكتبة torchprofile للغة APL للغة APL",
+  "title": "مكتبة torchprofile للغة APL",
   "description": "مكتبة torchprofile للغة APL. كلمات عربية للغة APL تلف حزمة torchprofile.",
   "entry": "torchprofile_funcs.py",
   "license": "PSF-2.0",
