@@ -1,20 +1,20 @@
 {
-  "name": "torchprofile",
-  "package": "torchprofile",
-  "version": "1.0.0",
-  "title": "مكتبة torchprofile للغة APL",
-  "description": "مكتبة torchprofile للغة APL. كلمات عربية للغة APL تلف حزمة torchprofile.",
-  "entry": "torchprofile_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torchprofile"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torchprofile"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torchprofile"
+ "name": "torchprofile",
+ "package": "torchprofile",
+ "version": "1.0.0",
+ "title": "مكتبة torchprofile للغة APL",
+ "description": "عدّ عمليات نماذج PyTorch وأثرها بأسماء عربية: التتبّع والرسم.",
+ "entry": "torchprofile_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torchprofile"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torchprofile"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torchprofile"
 }
